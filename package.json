@@ -14,6 +14,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/x-money/base-yield-scanner"
-  }
+    "url": "git+https://github.com/writsop/base-yield-scanner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/writsop/base-yield-scanner/issues"
+  },
+  "homepage": "https://github.com/writsop/base-yield-scanner#readme"
 }
