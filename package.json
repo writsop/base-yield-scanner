@@ -1,0 +1,19 @@
+{
+  "name": "base-yield-scanner",
+  "version": "1.0.0",
+  "description": "Scan Base Network for legitimate DeFi yield opportunities",
+  "main": "index.js",
+  "bin": {
+    "base-scan": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["base", "defi", "yield", "crypto", "scanner"],
+  "author": "X-Money",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/x-money/base-yield-scanner"
+  }
+}
